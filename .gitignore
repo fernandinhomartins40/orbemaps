@@ -1,0 +1,20 @@
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Acervo e produtos de dados: apenas pequenas fixtures abertas são versionadas
+/data/
+/acervo/
+/base/
+/packages/
+/tiles/
+/graphs/
+
+# Saídas de ferramentas
+**/target/
+**/node_modules/
+**/dist/
+**/coverage/
